@@ -282,5 +282,5 @@ export default defineConfig([
 - [GO TOP ⮙](#top-header)
 
 <div style="with:100%;height:auto;text-align:right;">
-    <img src="./resources/docs/images/pr-banner-long.png">
+    <img src="./public/dev/pr-banner-long.png">
 </div>
