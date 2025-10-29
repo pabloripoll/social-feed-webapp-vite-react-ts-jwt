@@ -2,7 +2,7 @@
     <img src="./public/dev/pr-banner-long.png">
 </div>
 
-# Social Feed
+# Social Feed - React
 
 ![Assessment Only](https://img.shields.io/badge/purpose-assessment-blue)
 ![In Development](https://img.shields.io/badge/status-in--development-orange)
