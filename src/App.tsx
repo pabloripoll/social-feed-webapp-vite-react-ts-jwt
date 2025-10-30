@@ -3,7 +3,8 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 import Home from './pages/Home';
 import SignUp from './pages/SignUp';
 import SignIn from './pages/SignIn';
-import AccountLayout from './pages/account/AccountLayout';
+import PublicLayout from './layouts/PublicLayout';
+import AccountLayout from './layouts/AccountLayout';
 import AccountDashboard from './pages/account/AccountDashboard';
 import AccountProfile from './pages/account/AccountProfile';
 import AccountPosts from './pages/account/AccountPosts';
@@ -19,10 +20,15 @@ function ProtectedRoute({ children }: { children: React.ReactNode }) {
 const App: React.FC = () => (
   <AuthProvider>
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/home" element={<Home />} />
-      <Route path="/sign-in" element={<SignIn />} />
-      <Route path="/sign-up" element={<SignUp />} />
+      {/* Public routes with shared layout */}
+      <Route element={<PublicLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/home" element={<Home />} />
+        <Route path="/sign-in" element={<SignIn />} />
+        <Route path="/sign-up" element={<SignUp />} />
+      </Route>
+
+      {/* Protected account routes */}
       <Route path="/account/*" element={
         <ProtectedRoute>
           <AccountLayout />
@@ -33,6 +39,7 @@ const App: React.FC = () => (
         <Route path="posts" element={<AccountPosts />} />
         <Route path="settings" element={<AccountSettings />} />
       </Route>
+
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>
   </AuthProvider>
