@@ -11,7 +11,7 @@ export default ({ mode }: ConfigEnv): UserConfigExport => {
     plugins: [react()],
     server: {
       host: true,
-      port: parseInt(env.VITE_PORT ?? '') || 5173,
+      port: parseInt(env.VITE_PORT ?? '') || 3000,
     },
   })
 }
