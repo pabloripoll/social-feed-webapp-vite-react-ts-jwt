@@ -27,21 +27,13 @@ Refer to the linked Docker Platform repository for detailed setup and orchestrat
 - **Symfony 7**: [...soon](./)
 - **Go - Fiber**: [...soon](./)
 
-## Dev
-
-Sample user
-```json
-{
-    "email": "member@example.com",
-    "password": "12345678aZ!"
-}
-```
-
 ## Features
 
 - [Vite](https://vite.dev/)
+- [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Bootstrap 5](https://getbootstrap.com/docs/5.0/examples/)
+- [Font Awesome](https://fontawesome.com/search?o=r)
 
 Packages installed *(commands executed during project's setup - do not execute them)*
 ```bash
@@ -196,7 +188,7 @@ Restart the SPA Supervisord service
 ```bash
 $ sudo supervisorctl restart spa
 ```
-<br><br>
+<br>
 
 ## ESLint
 
