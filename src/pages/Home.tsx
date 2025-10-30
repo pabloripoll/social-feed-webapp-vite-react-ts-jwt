@@ -28,7 +28,14 @@ const Home: React.FC = () => {
       <header className="blog-header py-3 border-bottom mb-4 bg-body">
         <div className="container d-flex flex-wrap justify-content-between align-items-center">
           <Link className="navbar-brand fs-3 fw-bold text-primary" to="/">
-            SocialFeed
+            <img
+              src="/react.svg"
+              alt="React Logo"
+              className="me-2"
+              width="32"
+              height="32"
+            />
+            <span className="fs-3 fw-bold text-primary">SocialFeed</span>
           </Link>
           <ul className="nav">
             <li className="nav-item">
