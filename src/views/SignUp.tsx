@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { API_URL } from './../api';
+import { API_URL } from '../api';
 
 const SignUp: React.FC = () => {
   const [nickname, setNickname] = useState("");

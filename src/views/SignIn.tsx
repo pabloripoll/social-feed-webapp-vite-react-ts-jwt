@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext";
-import { API_URL } from './../api';
+import { API_URL } from '../api';
 
 const SignIn: React.FC = () => {
   const [email, setEmail] = useState("");

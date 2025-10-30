@@ -1,14 +1,14 @@
 import React from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
-import Home from './pages/Home';
-import SignUp from './pages/SignUp';
-import SignIn from './pages/SignIn';
+import Home from './views/Home';
+import SignUp from './views/SignUp';
+import SignIn from './views/SignIn';
 import PublicLayout from './layouts/PublicLayout';
 import AccountLayout from './layouts/AccountLayout';
-import AccountDashboard from './pages/account/AccountDashboard';
-import AccountProfile from './pages/account/AccountProfile';
-import AccountPosts from './pages/account/AccountPosts';
-import AccountSettings from './pages/account/AccountSettings';
+import AccountDashboard from './views/account/AccountDashboard';
+import AccountProfile from './views/account/AccountProfile';
+import AccountPosts from './views/account/AccountPosts';
+import AccountSettings from './views/account/AccountSettings';
 import { AuthProvider, useAuth } from './auth/AuthContext';
 
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
