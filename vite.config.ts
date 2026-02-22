@@ -1,6 +1,6 @@
-import { defineConfig, loadEnv } from 'vite';
-import type { UserConfigExport, ConfigEnv } from 'vite';
-import react from '@vitejs/plugin-react'
+import { defineConfig, loadEnv } from 'vite'
+import { UserConfigExport, ConfigEnv } from 'vite'
+import react from '@vitejs/plugin-react-swc'
 
 export default ({ mode }: ConfigEnv): UserConfigExport => {
   // Load env file based on `mode` in the current process cwd.

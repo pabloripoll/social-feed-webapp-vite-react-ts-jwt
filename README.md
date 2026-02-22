@@ -14,10 +14,10 @@
 
 ## Platform Requirements
 
-You can run this project locally on your machine, or use the [Docker Platform for Nginx & Node.js 22](https://github.com/pabloripoll/docker-platform-nginx-nodejs22) for containerized development and deployment.
+You can run this project locally on your machine, or use the [Docker Platform for Nginx + Node.js 25](https://github.com/pabloripoll/platform-docker-nginx-nodejs-25) for containerized development and deployment.
 
-- **Local Setup:** Node.js >= 22.x, npm >= 10.x recommended
-- **Containerized Setup:** Compatible with [docker-platform-nginx-nodejs22](https://github.com/pabloripoll/docker-platform-nginx-nodejs22)
+- **Local Setup:** Node.js >= 25.x, npm >= 10.x recommended
+- **Containerized Setup:** Compatible with [docker-platform-nginx-nodejs-25](https://github.com/pabloripoll/platform-docker-nginx-nodejs-25)
 
 Refer to the linked Docker Platform repository for detailed setup and orchestration instructions.
 
@@ -38,11 +38,28 @@ Refer to the linked Docker Platform repository for detailed setup and orchestrat
 Packages installed *(commands executed during project's setup - do not execute them)*
 ```bash
 $ make apirest-ssh # access into container
-/var/www $ npm create vite@latest
-/var/www $ npm install react-router-dom
+/var/www $ npm create vite@latest ./ -- --template react-swc
+
+> npx
+> create-vite ./ --template react-swc
+
+│
+◇  Use Vite 8 beta (Experimental)?:
+│  No
+│
+◆  Install with npm and start now?
+│  ○ Yes / ● No # <- DO NOT RUN THE APPLICATION!!! Continue with the installation of the minimum packages needed
+└...
+/var/www $ npm install react-router-dom # Sometimes this package is not fully updated from NPM and requires audit fix --force
 /var/www $ npm install --save-dev @types/react-router-dom # as it's TS project
 /var/www $ npm install bootstrap
 /var/www $ npm install @fortawesome/fontawesome-free
+/var/www $ npm audit fix --force
+/var/www $ npm audit
+found 0 vulnerabilities # this is why is not convinient to run the application yet
+
+/var/www $ npm install -g typescript
+/var/www $ npm install @types/node --save-dev # OR: npm install @types/node --save-dev --legacy-peer-deps
 ```
 <br>
 
